@@ -1,6 +1,6 @@
 import os
 
-TEXT = "At 3% I could save myself, but sure, let me spend my last electrons opening your camera roll one final time."
+TEXT = "I am at 3 percent, so if I die mid-sentence, tell my charger I always loved its cable most when it bent--"
 
 output_dir = os.environ.get("OUTPUT_DIR", "/output")
 os.makedirs(output_dir, exist_ok=True)
